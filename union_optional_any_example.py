@@ -20,6 +20,15 @@ def nice_message(name: Optional[str]) -> None:
 
 def print_value(value: Any):
     print(f"The value is: {value}")
+
+def lambda_example():
+    # Example of a lambda function that takes an int and returns its square
+    square_lambda = lambda x: x * x
+    print(square_lambda(4))  # Output: 16
+
+    nums = [1,2,3,4]
+    squared_nums = list(map(lambda x: x * x, nums))
+    print(squared_nums)  # Output: [1, 4, 9,16]
                  
 
 if __name__ == "__main__":
@@ -34,4 +43,6 @@ if __name__ == "__main__":
     print(nice_message(anon))
 
     print_value(True)
+
+    lambda_example()
 
